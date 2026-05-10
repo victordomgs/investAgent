@@ -1,0 +1,1601 @@
+﻿<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>11565</WindowHeight>
+  <WindowWidth>28800</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+  </Style>
+  <Style ss:ID="s63">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <NumberFormat ss:Format="Standard"/>
+  </Style>
+  <Style ss:ID="s64">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom"/>
+   <NumberFormat ss:Format="Standard"/>
+  </Style>
+  <Style ss:ID="s65">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial" ss:Bold="1"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Posiciones">
+  <Table ss:ExpandedColumnCount="12" ss:ExpandedRowCount="115" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultColumnWidth="60"
+   ss:DefaultRowHeight="15">
+   <Column ss:Index="5" ss:StyleID="s62" ss:Width="80.25"/>
+   <Column ss:StyleID="s62" ss:Width="60.75"/>
+   <Column ss:StyleID="s62" ss:Width="80.25"/>
+   <Column ss:StyleID="s62" ss:Width="66.75"/>
+   <Column ss:StyleID="s62" ss:Width="60.75"/>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">07-may-2026</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">iShares NASDAQ 100 UCITS ETF</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Inception Date</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">26 ene 2010</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Fund Holdings as of</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">07 may 2026</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Number of Securities</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">101,00</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Shares Outstanding</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">15.598.142,00</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Ticker</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Nombre</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Sector</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Clase de activo</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Valor de mercado</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Peso (%)</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Valor nominal</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Acciones</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Precio</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Localización</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Intercambio</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Mercado de divisas</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NVDA</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NVIDIA CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2440442875.5</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">8.6858199999999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2440442875.5</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">11538737</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">211.5</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AAPL</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">APPLE INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2003824723.2</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">7.1318400000000004</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2003824723.2</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">6971280</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">287.44</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MSFT</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MICROSOFT CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1483667840.0599999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">5.2805400000000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1483667840.0599999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3526078</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">420.77</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AMZN</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AMAZON.COM INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Consumo discrecional</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1382289075</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">4.9197300000000004</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1382289075</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">5097500</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">271.17</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">GOOGL</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ALPHABET INC CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Comunicación</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1100242161.03</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3.9158900000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1100242161.03</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2764497</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">397.99</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">GOOG</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ALPHABET INC CLASS C</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Comunicación</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1020731801</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3.6328999999999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1020731801</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2582170</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">395.3</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">TSLA</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">TESLA INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Consumo discrecional</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">975944770.74000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3.4735</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">975944770.74000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2370006</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">411.79</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MU</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MICRON TECHNOLOGY INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">954014623.32000005</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3.3954499999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">954014623.32000005</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1475364</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">646.63</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AVGO</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">BROADCOM INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">928804991.75999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3.30572</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">928804991.75999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2251321</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">412.56</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AMD</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ADVANCED MICRO DEVICES INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">872974191.17999995</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3.1070199999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">872974191.17999995</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2137233</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">408.46</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">META</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">META PLATFORMS INC CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Comunicación</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">863905319.62</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3.0747399999999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">863905319.62</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1400602</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">616.80999999999995</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">WMT</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">WALMART INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Productos básicos de consumo</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">834141793.79999995</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2.9688099999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">834141793.79999995</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">6406619</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">130.19999999999999</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">INTC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">INTEL CORPORATION CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">717795925.55999994</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2.5547200000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">717795925.55999994</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">6548038</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">109.62</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">COST</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">COSTCO WHOLESALE CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Productos básicos de consumo</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">588892412.5</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2.0959400000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">588892412.5</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">581875</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1012.06</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NFLX</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NETFLIX INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Comunicación</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">488453513</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1.7384599999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">488453513</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">5534884</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">88.25</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CSCO</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CISCO SYSTEMS INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">477211299.83999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1.69845</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">477211299.83999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">5178074</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">92.16</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">LRCX</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">LAM RESEARCH CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">469004014.95999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1.6692400000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">469004014.95999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1636898</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">286.52</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AMAT</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">APPLIED MATERIAL INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">427188381.36000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1.52041</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">427188381.36000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1040299</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">410.64</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">PLTR</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">PALANTIR TECHNOLOGIES INC CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">411679424.14999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1.4652099999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">411679424.14999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3003863</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">137.05000000000001</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">TXN</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">TEXAS INSTRUMENT INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">339332913.60000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1.2077199999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">339332913.60000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1189640</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">285.24</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">KLAC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">KLA CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">302958088.5</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1.07826</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">302958088.5</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">171818</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1763.25</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">LIN</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">LINDE PLC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Materiales</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">299970910.05000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1.0676300000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">299970910.05000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">607413</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">493.85</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">QCOM</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">QUALCOMM INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">282962147.44999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1.00709</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">282962147.44999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1396999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">202.55</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">TMUS</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">T MOBILE US INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Comunicación</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">280511995.80000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.99836999999999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">280511995.80000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1444449</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">194.2</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">PEP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">PEPSICO INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Productos básicos de consumo</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">280005256.75</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.99656999999999996</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">280005256.75</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1791575</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">156.29</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ADI</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ANALOG DEVICES INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">261437276.24000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.93049000000000004</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">261437276.24000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">639962</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">408.52</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">SNDK</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">SANDISK CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">258534562.31999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.92015000000000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">258534562.31999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">192942</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1339.96</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AMGN</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AMGEN INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cuidado de la Salud</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">232409610.71000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.82716999999999996</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">232409610.71000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">706219</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">329.09</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">STX</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">SEAGATE TECHNOLOGY HOLDINGS PLC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">219063880.80000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.77966999999999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">219063880.80000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">285820</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">766.44</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">GILD</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">GILEAD SCIENCES INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cuidado de la Salud</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">218187476.16</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.77654999999999996</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">218187476.16</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1627536</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">134.06</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ISRG</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">INTUITIVE SURGICAL INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cuidado de la Salud</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">211144944</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.75148999999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">211144944</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">465600</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">453.49</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">PANW</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">PALO ALTO NETWORKS INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">210250741.94999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.74831000000000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">210250741.94999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1069815</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">196.53</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">WDC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">WESTERN DIGITAL CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">206189902.50999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.73385</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">206189902.50999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">444461</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">463.91</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">APP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">APPLOVIN CORP CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">200791184.03999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.71464000000000005</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">200791184.03999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">402492</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">498.87</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MRVL</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MARVELL TECHNOLOGY INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">182736860.34</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.65037999999999996</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">182736860.34</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1142034</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">160.01</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">HON</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">HONEYWELL INTERNATIONAL INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Industriales</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">180059125.59</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.64085000000000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">180059125.59</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">833337</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">216.07</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">SHOP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">SHOPIFY SUBORDINATE VOTING INC CLA</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">179553776.86000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.63905000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">179553776.86000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1606889</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">111.74</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Canadá</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">BKNG</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">BOOKING HOLDINGS INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Consumo discrecional</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">177796861.44</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.63280000000000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">177796861.44</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1038048</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">171.28</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ASML</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ASML HOLDING ADR REPRESENTING NV</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">175616213.59999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.62504000000000004</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">175616213.59999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">115796</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1516.6</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Holanda</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CRWD</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CROWDSTRIKE HOLDINGS INC CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">167256775.59999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.59528999999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">167256775.59999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">330730</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">505.72</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">SBUX</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">STARBUCKS CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Consumo discrecional</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">156396776.90000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.55662999999999996</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">156396776.90000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1500065</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">104.26</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CEG</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CONSTELLATION ENERGY CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Servicios</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">147255673.19999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.52410000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">147255673.19999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">473065</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">311.27999999999997</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">INTU</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">INTUIT INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">147040800.5</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.52334000000000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">147040800.5</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">361475</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">406.78</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">VRTX</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">VERTEX PHARMACEUTICALS INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cuidado de la Salud</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">141133150</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.50231000000000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">141133150</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">332078</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">425</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ADBE</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ADOBE INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">136910160.41999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.48727999999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">136910160.41999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">533742</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">256.51</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CDNS</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CADENCE DESIGN SYSTEMS INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">129279530.09999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.46011999999999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">129279530.09999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">362229</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">356.9</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">SNPS</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">SYNOPSYS INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">126463707.51000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.4501</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">126463707.51000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">250329</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">505.19</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MELI</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MERCADOLIBRE INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Consumo discrecional</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">125096188.95999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.44523000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">125096188.95999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">66896</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1870.01</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CMCSA</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">COMCAST CORP CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Comunicación</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">123307768.95999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.43886999999999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">123307768.95999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">4699229</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">26.24</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MAR</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MARRIOTT INTERNATIONAL INC CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Consumo discrecional</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">121859643.15000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.43370999999999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">121859643.15000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">346143</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">352.05</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ADP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AUTOMATIC DATA PROCESSING INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Industriales</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">112660794.79000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.40096999999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">112660794.79000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">526231</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">214.09</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CSX</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CSX CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Industriales</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">108791752.68000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.38719999999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">108791752.68000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2446958</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">44.46</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">FTNT</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">FORTINET INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">104208649.11</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.37089</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">104208649.11</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">965163</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">107.97</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ORLY</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">OREILLY AUTOMOTIVE INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Consumo discrecional</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">103554128.72</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.36856</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">103554128.72</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1094884</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">94.58</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MDLZ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MONDELEZ INTERNATIONAL INC CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Productos básicos de consumo</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">102533863.04000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.36492999999999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">102533863.04000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1672384</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">61.31</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MPWR</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MONOLITHIC POWER SYSTEMS INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">101201847.36</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.36019000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">101201847.36</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">64216</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1575.96</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MNST</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MONSTER BEVERAGE CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Productos básicos de consumo</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">97631174.159999996</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.34748000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">97631174.159999996</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1285128</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">75.97</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">REGN</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">REGENERON PHARMACEUTICALS INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cuidado de la Salud</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">96354635.299999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.34294000000000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">96354635.299999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">135883</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">709.1</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ROST</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ROSS STORES INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Consumo discrecional</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">95653172.799999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.34044000000000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">95653172.799999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">426110</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">224.48</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NXPI</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NXP SEMICONDUCTORS NV</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">95407213.019999996</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.33956999999999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">95407213.019999996</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">328741</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">290.22000000000003</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AEP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AMERICAN ELECTRIC POWER INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Servicios</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">94240812.959999993</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.33540999999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">94240812.959999993</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">715246</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">131.76</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">DASH</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">DOORDASH INC CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Consumo discrecional</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">92600795.650000006</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.32957999999999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">92600795.650000006</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">540419</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">171.35</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CTAS</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CINTAS CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Industriales</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">89710383.359999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.31929000000000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">89710383.359999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">527584</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">170.04</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">PDD</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">PDD HOLDINGS ADS INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Consumo discrecional</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">89008332.930000007</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.31679000000000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">89008332.930000007</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">876843</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">101.51</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">China</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">WBD</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">WARNER BROS. DISCOVERY INC SERIES</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Comunicación</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">88180571.519999996</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.31384000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">88180571.519999996</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3251496</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">27.12</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">BKR</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">BAKER HUGHES CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Energía</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">82126755.719999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.2923</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">82126755.719999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1292724</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">63.53</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">DDOG</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">DATADOG INC CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">81214859.790000007</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.28904999999999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">81214859.790000007</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">430323</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">188.73</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">PCAR</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">PACCAR INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Industriales</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">78577940.900000006</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.27966999999999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">78577940.900000006</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">688978</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">114.05</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ABNB</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AIRBNB INC CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Consumo discrecional</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">78231584.819999993</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.27844000000000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">78231584.819999993</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">556967</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">140.46</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MSTR</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">STRATEGY INC CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">74657159.040000007</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.26571</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">74657159.040000007</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">415131</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">179.84</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MCHP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MICROCHIP TECHNOLOGY INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">71279092.319999993</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.25369000000000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">71279092.319999993</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">701704</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">101.58</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">FANG</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">DIAMONDBACK ENERGY INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Energía</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">71058989.950000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.25291000000000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">71058989.950000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">373111</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">190.45</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ADSK</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AUTODESK INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">69418333.920000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.24707000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">69418333.920000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">276523</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">251.04</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">FAST</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">FASTENAL</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Industriales</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">66468003.719999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.23657</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">66468003.719999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1498377</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">44.36</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">XEL</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">XCEL ENERGY INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Servicios</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">66329897.130000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.23608000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">66329897.130000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">824691</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">80.430000000000007</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">FER</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">FERROVIAL NV</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Industriales</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">65883173.549999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.23449</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">65883173.549999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">940785</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">70.03</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">España</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">EA</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ELECTRONIC ARTS INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Comunicación</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">65588170.049999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.23344000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">65588170.049999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">326553</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">200.85</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">EXC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">EXELON CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Servicios</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">59694989.390000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.21246000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">59694989.390000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1344179</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">44.41</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">IDXX</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">IDEXX LABORATORIES INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cuidado de la Salud</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">59690759.600000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.21245</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">59690759.600000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">104318</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">572.20000000000005</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD CASH</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Efectivo y Derivados</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cash</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">56977695.119999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.20279</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">56977695.119999997</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">56977695</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">&#45;-</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CCEP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">COCA COLA EUROPACIFIC PARTNERS PLC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Productos básicos de consumo</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">56972355</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.20277000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">56972355</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">609330</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">93.5</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Holanda</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">PYPL</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">PAYPAL HOLDINGS INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Financieros</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">56271602.060000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.20028000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">56271602.060000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1217473</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">46.22</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">TRI</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">THOMSON REUTERS CORP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Industriales</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">54407632.700000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.19364000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">54407632.700000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">582710</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">93.37</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Canadá</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ODFL</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">OLD DOMINION FREIGHT LINE INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Industriales</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">53832906.060000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.19159999999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">53832906.060000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">271801</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">198.06</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">TTWO</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">TAKE TWO INTERACTIVE SOFTWARE INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Comunicación</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">53638882.5</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.19091</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">53638882.5</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">239995</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">223.5</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ALNY</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ALNYLAM PHARMACEUTICALS INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cuidado de la Salud</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">51959724.630000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.18493000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">51959724.630000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">175593</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">295.91000000000003</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">KDP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">KEURIG DR PEPPER INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Productos básicos de consumo</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">50137332.920000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.17843999999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">50137332.920000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1757971</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">28.52</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ROP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ROPER TECHNOLOGIES INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">47985058.439999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.17077999999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">47985058.439999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">136151</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">352.44</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AXON</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">AXON ENTERPRISE INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Industriales</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">44786737.460000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.15939999999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">44786737.460000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">104914</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">426.89</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">PAYX</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">PAYCHEX INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Industriales</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">43940524.380000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.15639</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">43940524.380000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">466163</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">94.26</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CPRT</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">COPART INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Industriales</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">42320998.719999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.15062999999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">42320998.719999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1249144</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">33.880000000000003</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ARM</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ARM HOLDINGS AMERICAN DEPOSITARY S</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">38166491.75</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.13583999999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">38166491.75</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">178925</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">213.31</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Reino Unido</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">WDAY</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">WORKDAY INC CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">37094664</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.13202</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">37094664</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">283425</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">130.88</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">KHC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">KRAFT HEINZ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Productos básicos de consumo</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">36953693.399999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.13152</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">36953693.399999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1563185</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">23.64</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">GEHC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">GE HEALTHCARE TECHNOLOGIES INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cuidado de la Salud</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">36112575.520000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.12853000000000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">36112575.520000003</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">588728</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">61.34</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ZS</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">ZSCALER INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">32379867.960000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.11524</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">32379867.960000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">211924</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">152.79</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CTSH</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">COGNIZANT TECHNOLOGY SOLUTIONS COR</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Tecnología de la Información</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">32238950.239999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.11473999999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">32238950.239999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">620696</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">51.94</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">DXCM</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">DEXCOM INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cuidado de la Salud</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">31312612.800000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.11144999999999999</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">31312612.800000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">514080</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">60.91</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">VRSK</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">VERISK ANALYTICS INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Industriales</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">30995072.010000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.11032</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">30995072.010000002</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">177429</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">174.69</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">INSM</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">INSMED INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cuidado de la Salud</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">29571255</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.10525</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">29571255</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">281631</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">105</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CHTR</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CHARTER COMMUNICATIONS INC CLASS A</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Comunicación</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">26673710.640000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">9.493E-2</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">26673710.640000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">166461</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">160.24</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CSGP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">COSTAR GROUP INC</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Inmobiliario</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Equity</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">19374057.780000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">6.8949999999999997E-2</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">19374057.780000001</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">553861</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">34.979999999999997</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">EUR</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">EUR CASH</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Efectivo y Derivados</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cash</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3820923.4</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1.3599999999999999E-2</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3820923.4</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3244394</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">117.77</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Unión Europea</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">&#45;-</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">EUR</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">MLIFT</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CASH COLLATERAL USD MLIFT</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Efectivo y Derivados</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cash Collateral and Margins</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3710000</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1.32E-2</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3710000</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">3710000</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Estados Unidos</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">&#45;-</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">GBP</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">GBP CASH</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Efectivo y Derivados</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cash</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">558612.61</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">1.99E-3</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">558612.61</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">409825</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">136.30000000000001</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Reino Unido</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">&#45;-</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">GBP</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CAD</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CAD CASH</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Efectivo y Derivados</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Cash</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">77.010000000000005</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">77.010000000000005</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">105</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">73.34</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Canadá</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">&#45;-</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">CAD</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NQM6</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">NASDAQ 100 E-MINI JUN 26</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Efectivo y Derivados</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Futures</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">57938145</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">101</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">28682.25</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">&#45;-</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">Index And Options Market</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String">USD</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <Selected/>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>
